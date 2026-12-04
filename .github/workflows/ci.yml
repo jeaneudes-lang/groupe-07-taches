@@ -1,4 +1,4 @@
-ame: CI Liste de taches
+name: CI Liste de taches
 on: [push, pull_request]
 jobs:
   verifier:
