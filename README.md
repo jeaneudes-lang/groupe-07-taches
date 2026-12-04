@@ -28,3 +28,12 @@ M1 · HTML feature-html index.html
 M2 · CSS feature-css style.css
 M3 · JavaScript feature-js script.js
 M4 · Intégration feature-readme README.md
+
+4. Ajout des commandes Docker
+
+docker compose up -d --build
+docker compose down 
+
+5. Ajou de badge CI
+
+![CI](https://github.com/jeaneudes-lang/groupe-07-taches/blob/main/.github/workflows/ci.yml/badge.svg)
