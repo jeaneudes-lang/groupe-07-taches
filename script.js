@@ -1,4 +1,3 @@
-script.js — M3
 const champ = document.getElementById("nouvelle-tache");
 const bouton = document.getElementById("btn-ajouter");
 const ul = document.getElementById("liste-taches");
